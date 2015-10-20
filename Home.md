@@ -1,3 +1,3 @@
-##Welcome to the scribext wiki!
+###Welcome to the scribext wiki!
 
 ping
